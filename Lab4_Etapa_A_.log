@@ -1,0 +1,19 @@
+LTspice 26.1.1 for Windows
+Circuit: E:\2026 ii\taller 2 lab maria elisia\Lab4_Etapa_A_.net
+Start Time: Sat Dec  5 18:55:40 2026
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 0.137 seconds.
+Total iterations: 701
+
+Files loaded:
+E:\2026 ii\taller 2 lab maria elisia\Lab4_Etapa_A_.net
+C:\Users\IVAN\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
+
